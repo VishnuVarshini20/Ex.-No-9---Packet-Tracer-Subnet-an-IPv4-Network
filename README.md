@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 28/8/26
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +20,8 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+<img width="1920" height="1080" alt="Screenshot 2026-08-28 105939" src="https://github.com/user-attachments/assets/6d2103ab-2b91-43e9-b685-c2a7342bb90e" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -93,10 +94,13 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-•	show ip interface brief on CustomerRouter<br>
-•	show ip route<br>
-•	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
-________________________________________<br>
+<img width="1920" height="1080" alt="Screenshot 2026-08-28 110018" src="https://github.com/user-attachments/assets/727c97e7-a5d2-4236-acab-cbe88fb4a375" />
+<img width="1920" height="1080" alt="Screenshot 2026-08-28 110036" src="https://github.com/user-attachments/assets/59f6814a-c2a0-4845-b4c4-e5262d57c61a" />
+<img width="1920" height="1080" alt="Screenshot 2026-08-28 105550" src="https://github.com/user-attachments/assets/ef785328-6ef8-4619-b9f8-b2ea9fa3a791" />
+
+
+
+________________________________________
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
 
